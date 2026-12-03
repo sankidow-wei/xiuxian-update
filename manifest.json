@@ -1,16 +1,16 @@
 {
- "version": "v11.17",
+ "version": "v11.18",
  "min_version": "v11.17",
  "min_shell": 1,
- "notes": "\u7acb\u5373\u524d\u5f80\" AND \"\u66ab\u4e0d\u53c3\u8207\"",
- "url": "https://raw.githubusercontent.com/sankidow-wei/xiuxian-update/main/content/content-v11.17.zip",
- "sha256": "f23d9dc501e00a21d6324505be5bdf9baf74165f86ede17ddc1961cce6a3d815",
- "size": 550520,
+ "notes": "\u66f4\u65b0\u5230 v11.18",
+ "url": "https://raw.githubusercontent.com/sankidow-wei/xiuxian-update/main/content/content-v11.18.zip",
+ "sha256": "8d8391903bfa4014df55d822e539efb60f83765f91a39ae133681211447c82af",
+ "size": 555117,
  "answers": {
   "url": "https://raw.githubusercontent.com/sankidow-wei/xiuxian-update/main/data/answers.json",
   "sha256": "72b99fedaa4a36a36bdb0e87c5e2e0e03b5f54e4cacad13990de5825e488f8b0"
  },
  "full_url": "",
- "time": "2026-11-23 15:37:00",
+ "time": "2026-12-03 12:45:02",
  "license": true
 }
